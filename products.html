@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Products | Shafa Garments</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<header>
+
+<div class="logo">
+    <img src="images/logo/logo.png" alt="Shafa Garments Logo">
+    <span>SHAFA GARMENTS</span>
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="products.html" class="active">Products</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li>
+    <a href="cart.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+        <span id="cart-count">0</span>
+    </a>
+</li>
+</ul>
+</nav>
+
+</header>
+
+<!-- Banner -->
+
+<section class="page-banner">
+
+<h1>Our Products</h1>
+
+<p>Discover the latest fashion collections.</p>
+
+</section>
+
+
+
+<!-- Categories -->
+
+<section class="categories">
+
+<button>All</button>
+<button>Men</button>
+<button>Women</button>
+<button>Kids</button>
+<button>Accessories</button>
+
+</section>
+<!-- ================= PRODUCT SEARCH ================= -->
+
+<section class="product-container">
+
+    <!-- ================= FILTER BUTTONS ================= -->
+
+<div class="filter-buttons">
+
+    <button onclick="filterProducts('all')">All</button>
+
+    <button onclick="filterProducts('men')">Men</button>
+
+    <button onclick="filterProducts('women')">Women</button>
+
+    <button onclick="filterProducts('kids')">Kids</button>
+
+</div>
+
+<!-- ================= MEN ================= -->
+
+<div class="product-card product men">
+<img src="images/men/shirt1.jpg" alt="Premium Cotton Shirt">
+<h3>Premium Cotton Shirt</h3>
+<p>₹999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Premium Cotton Shirt',999,'images/men/shirt1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/shirt2.jpg" alt="Formal Pink Shirt">
+<h3>Formal Pink Shirt</h3>
+<p>₹1199</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Formal Pink Shirt',1199,'images/men/shirt2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/tshirt1.jpg" alt="Casual T-Shirt">
+<h3>Casual T-Shirt</h3>
+<p>₹699</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Casual T-Shirt',699,'images/men/tshirt1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/tshirt2.jpg" alt="Cyan T-Shirt">
+<h3>Cyan T-Shirt</h3>
+<p>₹799</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Cyan T-Shirt',799,'images/men/tshirt2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/jeans1.jpg" alt="Blue Denim Jeans">
+<h3>Blue Denim Jeans</h3>
+<p>₹1499</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Blue Denim Jeans',1499,'images/men/jeans1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/jeans2.jpg" alt="Grey Slim Jeans">
+<h3>Grey Slim Jeans</h3>
+<p>₹1599</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Grey Slim Jeans',1599,'images/men/jeans2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/jacket1.jpg" alt="Winter Jacket">
+<h3>Winter Jacket</h3>
+<p>₹2499</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Winter Jacket',2499,'images/men/jacket1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/jacket2.jpg" alt="Casual Jacket">
+<h3>Casual Jacket</h3>
+<p>₹2999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Casual Jacket',2999,'images/men/jacket2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/shoes1.jpg" alt="Sports Shoes">
+<h3>Sports Shoes</h3>
+<p>₹1899</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Sports Shoes',1899,'images/men/shoes1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/shoes2.jpg" alt="Formal Shoes">
+<h3>Formal Shoes</h3>
+<p>₹1699</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Formal Shoes',1699,'images/men/shoes2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/watch.jpg" alt="Analog Watch">
+<h3>Analog Watch</h3>
+<p>₹1299</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Analog Watch',1299,'images/men/watch.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product men">
+<img src="images/men/belt.jpg" alt="Leather Belt">
+<h3>Leather Belt</h3>
+<p>₹599</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Leather Belt',599,'images/men/belt.jpg')">
+    Buy Now
+</button>
+</div>
+
+<!-- ================= WOMEN ================= -->
+
+<div class="product-card product women">
+<img src="images/women/kurti1.jpg" alt="Designer Kurti">
+<h3>Designer Kurti</h3>
+<p>₹899</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Designer Kurti',899,'images/women/kurti1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/kurti2.jpg" alt="Cotton Kurti">
+<h3>Cotton Kurti</h3>
+<p>₹999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Cotton Kurti',999,'images/women/kurti2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/saree1.jpg" alt="Silk Saree">
+<h3>Silk Saree</h3>
+<p>₹2499</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Silk Saree',2499,'images/women/saree1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/saree2.jpg" alt="Designer Saree">
+<h3>Designer Saree</h3>
+<p>₹2899</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Designer Saree',2899,'images/women/saree2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/dress1.jpg" alt="Party Wear Dress">
+<h3>Party Wear Dress</h3>
+<p>₹1999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Party Wear Dress',1999,'images/women/dress1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/dress2.jpg" alt="Casual Dress">
+<h3>Casual Dress</h3>
+<p>₹1599</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Casual Dress',1599,'images/women/dress2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/top1.jpg" alt="Fashion Top">
+<h3>Fashion Top</h3>
+<p>₹799</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Fashion Top',799,'images/women/top1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/top2.jpg" alt="Printed Top">
+<h3>Printed Top</h3>
+<p>₹699</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Printed Top',699,'images/women/top2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/legging.jpg" alt="Comfort Leggings">
+<h3>Comfort Leggings</h3>
+<p>₹599</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Comfort Leggings',599,'images/women/legging.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/bag.jpg" alt="Women's Handbag">
+<h3>Women's Handbag</h3>
+<p>₹1299</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Womens Handbag',1299,'images/women/bag.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/shoe.jpg" alt="Fashion Sandals">
+<h3>Fashion Sandals</h3>
+<p>₹1499</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Fashion Sandals',1499,'images/women/shoe.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/jewellery.jpg" alt="Designer Jewellery">
+<h3>Designer Jewellery</h3>
+<p>₹999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Designer Jewellery',999,'images/women/jewellery.jpg')">
+    Buy Now
+</button>
+</div>
+
+<!-- ================= KIDS ================= -->
+
+<div class="product-card product kids">
+<img src="images/kids/boys1.jpg" alt="Boys Casual Shirt">
+<h3>Boys Casual Shirt</h3>
+<p>₹699</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Boys Casual Shirt',699,'images/kids/boys1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/boys2.jpg" alt="Boys T-Shirt">
+<h3>Boys T-Shirt</h3>
+<p>₹499</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Boys T-Shirt',499,'images/kids/boys2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/girls1.jpg" alt="Girls Party Dress">
+<h3>Girls Party Dress</h3>
+<p>₹899</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Girls Party Dress',899,'images/kids/girls1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/girls2.jpg" alt="Girls Frock">
+<h3>Girls Frock</h3>
+<p>₹799</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Girls Frock',799,'images/kids/girls2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/baby1.jpg" alt="Baby Romper">
+<h3>Baby Romper</h3>
+<p>₹599</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Baby Romper',599,'images/kids/baby1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/baby2.jpg" alt="Baby Dress">
+<h3>Baby Dress</h3>
+<p>₹699</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Baby Dress',699,'images/kids/baby2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/shoes1.jpg" alt="Kids Sports Shoes">
+<h3>Kids Sports Shoes</h3>
+<p>₹999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Kids Sports Shoes',999,'images/kids/shoes1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/shoes2.jpg" alt="Kids Sandals">
+<h3>Kids Sandals</h3>
+<p>₹899</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Kids Sandals',899,'images/kids/shoes2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/jacket1.jpg" alt="Kids Winter Jacket">
+<h3>Kids Winter Jacket</h3>
+<p>₹1499</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Kids Winter Jacket',1499,'images/kids/jacket1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/schoolbag.jpg" alt="School Bag">
+<h3>School Bag</h3>
+<p>₹799</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('School Bag',799,'images/kids/schoolbag.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/cap.jpg" alt="Kids Cap">
+<h3>Kids Cap</h3>
+<p>₹399</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Kids Cap',399,'images/kids/cap.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product kids">
+<img src="images/kids/toy.jpg" alt="Soft Toy">
+<h3>Soft Toy</h3>
+<p>₹699</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Soft Toy',699,'images/kids/toy.jpg')">
+    Buy Now
+</button>
+</div>
+
+</section>
+
+<!-- Offer -->
+
+<section class="offer-banner">
+
+<h2>Festival Sale</h2>
+
+<h1>Up To 50% OFF</h1>
+
+<p>Limited Time Offer</p>
+
+<a href="#">Shop Now</a>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 Shafa Garments | All Rights Reserved.
+
+</p>
+
+</footer>
+<script src="js/script.js"></script>
+<script src="js/filter.js"></script>
+<script src="js/cart.js"></script>
+
+</body>
+
+</html>

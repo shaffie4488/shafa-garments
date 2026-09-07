@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Women Collection | Shafa Garments</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+    <img src="images/logo/logo.png" alt="Shafa Garments Logo">
+    <span>SHAFA GARMENTS</span>
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="men.html">Men</a></li>
+
+<li><a href="women.html" class="active">Women</a></li>
+
+<li><a href="kids.html">Kids</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+<li>
+    <a href="cart.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+        <span id="cart-count">0</span>
+    </a>
+</li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Banner -->
+
+<section class="page-banner">
+
+<h1>Women's Fashion Collection</h1>
+
+<p>Discover Elegant Kurtis, Sarees, Dresses & Accessories</p>
+
+</section>
+
+<!-- Categories -->
+
+<section class="categories">
+
+<button>Kurtis</button>
+
+<button>Sarees</button>
+
+<button>Dresses</button>
+
+<button>Tops</button>
+
+<button>Leggings</button>
+
+<button>Accessories</button>
+
+</section>
+
+<!-- Products -->
+
+<section class="product-container">
+
+<div class="product-card product women">
+<img src="images/women/kurti1.jpg" alt="Designer Kurti">
+<h3>Designer Kurti</h3>
+<p>₹899</p>
+<div class="rating">★★★★★</div>
+<button>Buy Now</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/kurti2.jpg" alt="Cotton Kurti">
+<h3>Cotton Kurti</h3>
+<p>₹999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Cotton Kurti',999,'images/women/kurti2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/saree1.jpg" alt="Silk Saree">
+<h3>Silk Saree</h3>
+<p>₹2499</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Silk Saree',2499,'images/women/saree1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/saree2.jpg" alt="Designer Saree">
+<h3>Designer Saree</h3>
+<p>₹2999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Designer Saree',2999,'images/women/saree2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/dress1.jpg" alt="Party Wear Dress">
+<h3>Party Wear Dress</h3>
+<p>₹1899</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Party Wear Dress',1899,'images/women/dress1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/dress2.jpg" alt="Casual Dress">
+<h3>Casual Dress</h3>
+<p>₹1499</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Casual Dress',1499,'images/women/dress2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/top1.jpg" alt="Fashion Top">
+<h3>Fashion Top</h3>
+<p>₹799</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Fashion Top',799,'images/women/top1.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/top2.jpg" alt="Printed Top">
+<h3>Printed Top</h3>
+<p>₹699</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Printed Top',699,'images/women/top2.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/legging.jpg" alt="Comfort Leggings">
+<h3>Comfort Leggings</h3>
+<p>₹599</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Comfort Leggings',599,'images/women/legging.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/bag.jpg" alt="Women's Handbag">
+<h3>Women's Handbag</h3>
+<p>₹1299</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Women Handbag',1299,'images/women/bag.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/shoe.jpg" alt="Fashion Sandals">
+<h3>Fashion Sandals</h3>
+<p>₹1499</p>
+<div class="rating">★★★★☆</div>
+<button onclick="addToCart('Fashion Sandals',1499,'images/women/shoe.jpg')">
+    Buy Now
+</button>
+</div>
+
+<div class="product-card product women">
+<img src="images/women/jewellery.jpg" alt="Designer Jewellery">
+<h3>Designer Jewellery</h3>
+<p>₹999</p>
+<div class="rating">★★★★★</div>
+<button onclick="addToCart('Designer Jewellery',999,'images/women/jewellery.jpg')">
+    Buy Now
+</button>
+</div>
+
+</section>
+
+<!-- Offer Banner -->
+
+<section class="offer-banner">
+
+<h2>Women's Fashion Festival</h2>
+
+<h1>Flat 40% OFF</h1>
+
+<p>Exclusive Offers on Kurtis, Sarees, Dresses & Accessories.</p>
+
+<a href="products.html">Shop Now</a>
+
+</section>
+
+<!-- Why Choose Us -->
+
+<section class="why">
+
+<h2>Why Choose Our Women's Collection?</h2>
+
+<div class="why-container">
+
+<div class="why-box">
+
+<i class="fa-solid fa-shirt"></i>
+
+<h3>Latest Trends</h3>
+
+<p>Modern fashion inspired by today's styles.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-heart"></i>
+
+<h3>Premium Quality</h3>
+
+<p>Comfortable fabrics with elegant designs.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-award"></i>
+
+<h3>Best Collection</h3>
+
+<p>Handpicked outfits for every occasion.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-truck-fast"></i>
+
+<h3>Fast Delivery</h3>
+
+<p>Quick and secure delivery across India.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 Shafa Garments | Women's Collection | All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

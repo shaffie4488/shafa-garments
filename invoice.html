@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Invoice | Shafa Garments</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+    <img src="images/logo/logo.png" alt="Shafa Garments Logo">
+    <span>SHAFA GARMENTS</span>
+</div>
+
+</header>
+
+<section class="page-banner">
+
+<h1>Invoice</h1>
+
+<p>Thank you for shopping with us!</p>
+
+</section>
+
+<section class="invoice-container">
+
+<h2>Order Invoice</h2>
+
+<hr><br>
+
+<p><strong>Customer:</strong> <span id="customer-name"></span></p>
+
+<p><strong>Email:</strong> <span id="customer-email"></span></p>
+
+<p><strong>Phone:</strong> <span id="customer-phone"></span></p>
+
+<p><strong>Address:</strong> <span id="customer-address"></span></p>
+
+<p><strong>Payment:</strong> <span id="payment-method"></span></p>
+
+<br>
+
+<h3>Products</h3>
+
+<div id="invoice-items"></div>
+
+<hr>
+
+<h2>Total : ₹<span id="invoice-total">0</span></h2>
+
+<br>
+
+<button onclick="window.print()" class="checkout-btn">
+
+🖨 Print Invoice
+
+</button>
+
+<br><br>
+
+<a href="index.html" class="checkout-btn">
+
+Continue Shopping
+
+</a>
+
+</section>
+
+<script src="js/invoice.js"></script>
+
+</body>
+
+</html>

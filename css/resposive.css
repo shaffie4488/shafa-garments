@@ -1,0 +1,121 @@
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+/* Tablets */
+
+@media (max-width:992px){
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.featured-container,
+.latest-container,
+.why-container,
+.review-container,
+.offers-container,
+.footer-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+/* Mobile Phones */
+
+@media (max-width:768px){
+
+header{
+    flex-direction:column;
+    padding:15px;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    display:block;
+    margin:10px 0;
+}
+
+.hero{
+    height:70vh;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.featured-container,
+.latest-container,
+.why-container,
+.review-container,
+.offers-container,
+.footer-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.newsletter-form{
+
+    flex-direction:column;
+
+}
+
+.newsletter-form input{
+
+    width:100%;
+
+}
+
+.newsletter-form button{
+
+    width:100%;
+
+}
+
+.contact{
+
+    flex-direction:column;
+
+}
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width:480px){
+
+.hero h1{
+
+    font-size:26px;
+
+}
+
+.hero p{
+
+    font-size:14px;
+
+}
+
+.btn{
+
+    padding:12px 20px;
+
+    font-size:15px;
+
+}
+
+}

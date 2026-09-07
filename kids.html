@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kids Collection | Shafa Garments</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+    <img src="images/logo/logo.png" alt="Shafa Garments Logo">
+    <span>SHAFA GARMENTS</span>
+</div>
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="men.html">Men</a></li>
+
+<li><a href="women.html">Women</a></li>
+
+<li><a href="kids.html" class="active">Kids</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+<li>
+    <a href="cart.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+        <span id="cart-count">0</span>
+    </a>
+</li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Banner -->
+
+<section class="page-banner">
+
+<h1>Kids Fashion Collection</h1>
+
+<p>Comfortable, Colorful & Stylish Clothes for Boys and Girls</p>
+
+</section>
+
+<!-- Categories -->
+
+<section class="categories">
+
+<button>Boys Wear</button>
+
+<button>Girls Wear</button>
+
+<button>Baby Wear</button>
+
+<button>School Wear</button>
+
+<button>Party Wear</button>
+
+<button>Footwear</button>
+
+</section>
+
+<!-- Products -->
+
+<section class="product-container">
+
+    <!-- Product 1 -->
+    <div class="product-card product kids">
+        <img src="images/kids/boys1.jpg" alt="Boys Casual Shirt">
+        <h3>Boys Casual Shirt</h3>
+        <p>₹699</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Boys Casual Shirt',599,'images/kids/boys1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card product kids">
+        <img src="images/kids/boys2.jpg" alt="Boys T-Shirt">
+        <h3>Boys T-Shirt</h3>
+        <p>₹599</p>
+        <div class="rating">★★★★☆</div>
+       <button onclick="addToCart('Boys Printed T-Shirt',499,'images/kids/boys2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card product kids">
+        <img src="images/kids/girls1.jpg" alt="Girls Party Dress">
+        <h3>Girls Party Dress</h3>
+        <p>₹899</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Girls Party Dress',899,'images/kids/girls1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card product kids">
+        <img src="images/kids/girls2.jpg" alt="Girls Frock">
+        <h3>Girls Frock</h3>
+        <p>₹799</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Girls Frock',799,'images/kids/girls2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card product kids">
+        <img src="images/kids/baby1.jpg" alt="Baby Romper">
+        <h3>Baby Romper</h3>
+        <p>₹499</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Baby Romper',499,'images/kids/baby1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card product kids">
+        <img src="images/kids/baby2.jpg" alt="Baby Dress">
+        <h3>Baby Dress</h3>
+        <p>₹599</p>
+        <div class="rating">★★★★☆</div>
+        <button onclick="addToCart('Baby Dress',599,'images/kids/baby2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="product-card product kids">
+        <img src="images/kids/shoes1.jpg" alt="Kids Sports Shoes">
+        <h3>Kids Sports Shoes</h3>
+        <p>₹999</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Kids Sports Shoes',999,'images/kids/shoes1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="product-card product kids">
+        <img src="images/kids/shoes2.jpg" alt="Kids Sandals">
+        <h3>Kids Sandals</h3>
+        <p>₹899</p>
+        <div class="rating">★★★★☆</div>
+        <button onclick="addToCart('Kids Sandals',899,'images/kids/shoes2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="product-card product kids">
+        <img src="images/kids/jacket1.jpg" alt="Kids Winter Jacket">
+        <h3>Kids Winter Jacket</h3>
+        <p>₹1499</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Kids Winter Jacket',1499,'images/kids/jacket1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="product-card product kids">
+        <img src="images/kids/schoolbag.jpg" alt="School Bag">
+        <h3>School Bag</h3>
+        <p>₹799</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('School Bag',799,'images/kids/schoolbag.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 11 -->
+    <div class="product-card product kids">
+        <img src="images/kids/cap.jpg" alt="Kids Cap">
+        <h3>Kids Cap</h3>
+        <p>₹399</p>
+        <div class="rating">★★★★☆</div>
+        <button onclick="addToCart('Kids Cap',399,'images/kids/cap.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 12 -->
+    <div class="product-card product kids">
+        <img src="images/kids/toy.jpg" alt="Soft Toy">
+        <h3>Soft Toy</h3>
+        <p>₹699</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Soft Toy',699,'images/kids/toy.jpg')">
+    Buy Now
+</button>
+    </div>
+
+</section>
+
+<!-- Offer Banner -->
+
+<section class="offer-banner">
+
+<h2>Kids Fashion Festival</h2>
+
+<h1>Flat 35% OFF</h1>
+
+<p>Special offers on Boys, Girls & Baby Collections.</p>
+
+<a href="products.html">Shop Now</a>
+
+</section>
+
+<!-- Why Choose Us -->
+
+<section class="why">
+
+<h2>Why Choose Our Kids Collection?</h2>
+
+<div class="why-container">
+
+<div class="why-box">
+
+<i class="fa-solid fa-child"></i>
+
+<h3>Comfortable Clothing</h3>
+
+<p>Soft and skin-friendly fabrics for children.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-palette"></i>
+
+<h3>Colorful Designs</h3>
+
+<p>Modern and attractive styles for every age.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-award"></i>
+
+<h3>Premium Quality</h3>
+
+<p>Durable materials for everyday wear.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-truck-fast"></i>
+
+<h3>Fast Delivery</h3>
+
+<p>Quick and safe doorstep delivery.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 Shafa Garments | Kids Collection | All Rights Reserved.
+
+</p>
+
+</footer>
+<script src="js/script.js"></script>
+</body>
+
+</html>

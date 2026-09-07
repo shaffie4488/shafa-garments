@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Men Collection | Shafa Garments</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+    <img src="images/logo/logo.png" alt="Shafa Garments Logo">
+    <span>SHAFA GARMENTS</span>
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="men.html" class="active">Men</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+<li>
+    <a href="cart.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+        <span id="cart-count">0</span>
+    </a>
+</li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Banner -->
+
+<section class="page-banner">
+
+<h1>Men's Fashion Collection</h1>
+
+<p>Premium Shirts, T-Shirts, Jeans, Jackets & Accessories</p>
+
+</section>
+
+<!-- Categories -->
+
+<section class="categories">
+
+<button>Shirts</button>
+
+<button>T-Shirts</button>
+
+<button>Jeans</button>
+
+<button>Jackets</button>
+
+<button>Shoes</button>
+
+<button>Accessories</button>
+
+</section>
+
+<!-- Products -->
+
+<!-- Products -->
+
+<section class="product-container">
+
+    <!-- Product 1 -->
+    <div class="product-card product men">
+        <img src="images/men/shirt1.jpg" alt="Premium Cotton Shirt">
+        <h3>Premium Cotton Shirt</h3>
+        <p>₹999</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Premium Cotton Shirt',999,'images/men/shirt1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card product men">
+        <img src="images/men/shirt2.jpg" alt="Formal White Shirt">
+        <h3>Formal White Shirt</h3>
+        <p>₹1199</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Formal White Shirt',1199,'images/men/shirt2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card product men">
+        <img src="images/men/tshirt1.jpg" alt="Casual T-Shirt">
+        <h3>Casual T-Shirt</h3>
+        <p>₹699</p>
+        <div class="rating">★★★★☆</div>
+        <button onclick="addToCart('Casual T-Shirt',699,'images/men/tshirt1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card product men">
+        <img src="images/men/tshirt2.jpg" alt="Printed T-Shirt">
+        <h3>Printed T-Shirt</h3>
+        <p>₹799</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Printed T-Shirt',799,'images/men/tshirt2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card product men">
+        <img src="images/men/jeans1.jpg" alt="Blue Denim Jeans">
+        <h3>Blue Denim Jeans</h3>
+        <p>₹1499</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Blue Denim Jeans',1499,'images/men/jeans1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card product men">
+        <img src="images/men/jeans2.jpg" alt="Black Slim Jeans">
+        <h3>Black Slim Jeans</h3>
+        <p>₹1599</p>
+        <div class="rating">★★★★☆</div>
+        <button onclick="addToCart('Black Slim Jeans',1599,'images/men/jeans2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="product-card product men">
+        <img src="images/men/jacket1.jpg" alt="Winter Jacket">
+        <h3>Winter Jacket</h3>
+        <p>₹2499</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Winter Jacket',2499,'images/men/jacket1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="product-card product men">
+        <img src="images/men/jacket2.jpg" alt="Leather Jacket">
+        <h3>Leather Jacket</h3>
+        <p>₹2999</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Leather Jacket',2999,'images/men/jacket2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="product-card product men">
+        <img src="images/men/shoes1.jpg" alt="Sports Shoes">
+        <h3>Sports Shoes</h3>
+        <p>₹1899</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Sports Shoes',1899,'images/men/shoes1.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="product-card product men">
+        <img src="images/men/shoes2.jpg" alt="Casual Sneakers">
+        <h3>Casual Sneakers</h3>
+        <p>₹1699</p>
+        <div class="rating">★★★★☆</div>
+        <button onclick="addToCart('Casual Sneakers',1699,'images/men/shoes2.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 11 -->
+    <div class="product-card product men">
+        <img src="images/men/watch.jpg" alt="Fashion Watch">
+        <h3>Fashion Watch</h3>
+        <p>₹1299</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Fashion Watch',1299,'images/men/watch.jpg')">
+    Buy Now
+</button>
+    </div>
+
+    <!-- Product 12 -->
+    <div class="product-card product men">
+        <img src="images/men/belt.jpg" alt="Leather Belt">
+        <h3>Leather Belt</h3>
+        <p>₹599</p>
+        <div class="rating">★★★★★</div>
+        <button onclick="addToCart('Leather Belt',599,'images/men/belt.jpg')">
+    Buy Now
+</button>
+    </div>
+
+</section>
+<!-- Offer Banner -->
+
+<section class="offer-banner">
+
+<h2>Men's Fashion Sale</h2>
+
+<h1>Flat 40% OFF</h1>
+
+<p>Upgrade your wardrobe with premium collections.</p>
+
+<a href="products.html">Shop Now</a>
+
+</section>
+
+<!-- Why Choose Us -->
+
+<section class="why">
+
+<h2>Why Shop Men's Collection?</h2>
+
+<div class="why-container">
+
+<div class="why-box">
+
+<i class="fa-solid fa-shirt"></i>
+
+<h3>Premium Fabric</h3>
+
+<p>Soft, durable and comfortable clothing.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-award"></i>
+
+<h3>Top Quality</h3>
+
+<p>Hand-picked stylish collections.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-truck-fast"></i>
+
+<h3>Fast Delivery</h3>
+
+<p>Quick and safe delivery service.</p>
+
+</div>
+
+<div class="why-box">
+
+<i class="fa-solid fa-tags"></i>
+
+<h3>Best Prices</h3>
+
+<p>Affordable pricing with exciting offers.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 Shafa Garments | Men's Collection | All Rights Reserved.
+
+</p>
+
+</footer>
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
